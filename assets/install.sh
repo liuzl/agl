@@ -4,7 +4,7 @@
 # Served by a hub (with its URL and a one-time pairing code filled in), it
 # also installs autostart and links this machine to the hub. Downloaded from
 # GitHub Releases as is, it only installs agl:
-#   curl -fsSL https://github.com/thinkany-ai/agl/releases/latest/download/install.sh | sh
+#   curl -fsSL https://github.com/liuzl/agl/releases/latest/download/install.sh | sh
 set -eu
 umask 077
 
@@ -15,7 +15,7 @@ CONNECT_ARGS="${AGL_CONNECT_ARGS:-__CONNECT_ARGS__}"
 # product's name cannot leak into another product's link.
 APP_NAME="__APP_NAME__"
 INSTALL_DIR="${AGL_INSTALL_DIR:-$HOME/.agl/bin}"
-RELEASES="${AGL_RELEASES_URL:-https://github.com/thinkany-ai/agl/releases/latest/download}"
+RELEASES="${AGL_RELEASES_URL:-https://github.com/liuzl/agl/releases/latest/download}"
 # Spelled in pieces so a hub filling in the placeholders leaves these alone.
 [ "$HUB_URL" = "__HUB""_URL__" ] && HUB_URL=""
 [ "$CONNECT_ARGS" = "__CONNECT""_ARGS__" ] && CONNECT_ARGS=""

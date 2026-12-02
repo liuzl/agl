@@ -133,7 +133,7 @@ fn store_path() -> PathBuf {
     config::home().join("hub.json")
 }
 
-pub const DEFAULT_RELEASE_URL: &str = "https://github.com/thinkany-ai/agl/releases/latest/download";
+pub const DEFAULT_RELEASE_URL: &str = "https://github.com/liuzl/agl/releases/latest/download";
 
 pub async fn run(
     listen: String,

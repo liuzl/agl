@@ -14,7 +14,7 @@ use std::sync::OnceLock;
 use anyhow::{bail, Result};
 
 /// GitHub releases of agl itself (see update.rs for the layout).
-pub const AGL_RELEASES: &str = "https://github.com/thinkany-ai/agl/releases";
+pub const AGL_RELEASES: &str = "https://github.com/liuzl/agl/releases";
 
 /// What a product shipping agl calls itself.
 #[derive(Clone, Debug, PartialEq)]
